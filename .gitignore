@@ -1,0 +1,46 @@
+# macOS and OS metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+Thumbs.db
+Desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.code-workspace
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Dependencies and build caches
+node_modules/
+.cache/
+.parcel-cache/
+dist/
+
+# Test and browser-automation output
+coverage/
+.nyc_output/
+test-results/
+playwright-report/
+output/
+qa-screenshots/
+
+# Local server state
+*.pid
+.vercel
