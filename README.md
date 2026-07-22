@@ -43,7 +43,7 @@ Codex with GPT-5.6 was used as an implementation and debugging collaborator duri
 
 GPT-5.6's long-context reasoning was especially useful for tracking coupled state across the game's many rituals while preserving narrative, interaction, accessibility, and visual requirements together. The human creative and product decisions remained central: Joyce defined the story, emotional tone, hand-painted direction, no-failure philosophy, ritual mechanics, Energy/Spark system, and intended audience.
 
-The primary Codex `/feedback` Session ID is included in the Devpost submission.
+Primary Codex Session ID (`/feedback`): `019f64fc-331e-7072-aeff-eba3fe2170bb`. This is the primary Lost Spark build thread; Codex records the same value as its `session_id`.
 
 ## Hackathon status
 
