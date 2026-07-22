@@ -2,6 +2,10 @@
 
 The Lost Spark is a gentle illustrated browser game about a creatively exhausted artist finding her way back through small acts of care, play, and observation. The experience is failure-free: each ritual restores Energy or Spark and gradually wakes the studio.
 
+## Play online
+
+[Play The Lost Spark](https://the-lost-spark.vercel.app) in a current desktop browser. No account, installation, API key, or credentials are required.
+
 ## Run locally
 
 No install, build step, account, or API key is required.
